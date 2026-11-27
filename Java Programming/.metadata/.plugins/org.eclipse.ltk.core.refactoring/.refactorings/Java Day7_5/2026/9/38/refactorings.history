@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;com.cdac.main.StringTest&apos; to &apos;ThreadingTest&apos;&#x0D;&#x0A;- Original project: &apos;Java Day7_5&apos;&#x0D;&#x0A;- Original element: &apos;com.cdac.main.StringTest&apos;&#x0D;&#x0A;- Renamed element: &apos;com.cdac.main.ThreadingTest&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;StringTest&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;com.cdac.main{StringTest.java[StringTest" matchStrategy="1" name="ThreadingTest" qualified="false" references="true" similarDeclarations="false" stamp="1789630675681" textual="false" version="1.0"/>
+</session>

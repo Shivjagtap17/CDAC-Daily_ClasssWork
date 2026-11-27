@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.cdac.main.InheristanceTest.java&apos; to &apos;InheritanceTest.java&apos;&#x0D;&#x0A;- Original project: &apos;Java Day4_2&apos;&#x0D;&#x0A;- Original element: &apos;com.cdac.main.InheristanceTest.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.cdac.main.InheritanceTest.java&apos;" description="Rename compilation unit &apos;InheristanceTest.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;com.cdac.main{InheristanceTest.java" name="InheritanceTest.java" references="false" stamp="1789193413216" version="1.0"/>
+</session>

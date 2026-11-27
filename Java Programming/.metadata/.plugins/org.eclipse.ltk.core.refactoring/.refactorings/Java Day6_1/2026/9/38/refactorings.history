@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.cdac.main.Test.java&apos; to &apos;ITest.java&apos;&#x0D;&#x0A;- Original project: &apos;Java Day6_1&apos;&#x0D;&#x0A;- Original element: &apos;com.cdac.main.Test.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.cdac.main.ITest.java&apos;" description="Rename compilation unit &apos;Test.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src&lt;com.cdac.main{Test.java" name="ITest.java" references="false" stamp="1789537082594" version="1.0"/>
+</session>

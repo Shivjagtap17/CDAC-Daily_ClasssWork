@@ -1,0 +1,7 @@
+Deep learning--> machine learning ---> Artifical intelligence
+
+
+# Machine Learning:
+--> Supervised (Learn from target examples)
+--> UnSupervised (find structure without label )
+

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;TestDmeo&apos; to &apos;TestDemo&apos;&#x0D;&#x0A;- Original project: &apos;Java_Day2_1&apos;&#x0D;&#x0A;- Original element: &apos;TestDmeo&apos;&#x0D;&#x0A;- Renamed element: &apos;TestDemo&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;TestDmeo&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;{TestDmeo.java[TestDmeo" matchStrategy="1" name="TestDemo" qualified="false" references="true" similarDeclarations="false" stamp="1789033574043" textual="false" version="1.0"/>
+</session>
